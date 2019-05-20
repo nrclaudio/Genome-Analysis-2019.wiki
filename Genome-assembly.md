@@ -1,3 +1,5 @@
+# Canu assembly with PacBio reads
+
 In order to assemble the _Enterococcus faecium_ genome we are going to first use PacBio long reads (already available and softlinked on the `projectdata` folder). Since we are working with such a relatively small genome, having long reads will allow us to assemble the genome with a low number of contigs. 
 
 We use [Canu](https://canu.readthedocs.io/en/latest/) instead of Celera, which is the assembler used in the original paper. This allow us to skip the previous processing steps of quality check and trimming, since the assembler does that for us. 
@@ -36,3 +38,10 @@ cat canu.04-04-2019.contigs.layout.tigInfo | tr "\\t" ","  > canu.04-04-2019.con
 |88    |7628                         |ungapped |0.00                                         |1.00    |unassm  |no     |no     |1          |
 
 As we can see we got a large contig (#tigID = 1) with high coverage. This probably corresponds to the whole bacterial chromosome, while the other contigs, smaller and with less coverage, correspond to the different plasmids of the bacteria.
+
+The chromosome is already circularized (as shown in the column sugCirc) so my initial idea of running `circlator` is discarded at this moment. The coverage seems good enough to keep the chromosome but we have a bunch of contigs with low coverage.
+
+Now we can use the short length Illumina reads to correct the assembly. 
+
+# Assembly correction with Illumina short reads
+
