@@ -94,7 +94,6 @@ Tn-seq samples were sequenced (50 nt, single-end) on one lane of a Illumina Hise
 
 _Genome assembly_
 
-[Assembly metadata](https://github.com/Slakky/stunning-garbanzo/blob/master/data/metadata/12864_2017_4299_MOESM1_ESM.csv)
 
 | Plasmid name | Size (bp) | Sequence coverage | Accession number |
 |:------------:|:---------:|:-----------------:|:----------------:|
@@ -108,7 +107,6 @@ _Genome assembly_
 
 _RNA-seq_
 
-[Differentially expressed genes](https://github.com/Slakky/stunning-garbanzo/blob/master/data/metadata/12864_2017_4299_MOESM4_ESM.csv)
 
 | Synonym       | Chromosome/Plasmid | Name   | Product                                             | Fold HSerum/BHI RNA-Seqa | q HSerum/BHI RNA-Seqb | 
 |---------------|--------------------|--------|-----------------------------------------------------|--------------------------|-----------------------| 
@@ -129,7 +127,6 @@ _RNA-seq_
 
 _Tn-seq_
 
-[Genes contributing to growth in human serum](https://github.com/Slakky/stunning-garbanzo/blob/master/data/metadata/12864_2017_4299_MOESM8_ESM.csv)
 
 | Synonym       | Chromosome/Plasmid | Name   | Product                                                       | fold change BHI/HSerum Tn-seqa | q BHI/HSerum_Tn-seqb | 
 |---------------|--------------------|--------|---------------------------------------------------------------|--------------------------------|----------------------| 
