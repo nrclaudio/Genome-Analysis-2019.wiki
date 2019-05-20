@@ -1,1 +1,1 @@
-# Genome assembly
+In order to assemble the _Enterococcus faecium_ genome we are going to first use PacBio long reads (already available and `softlinked` on the `projectdata`folder. Since we are working with such a relatively small genome, having long reads will allow us to assemble the genome with a low number of contigs. 
