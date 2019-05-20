@@ -1,4 +1,4 @@
-Welcome to the stunning-garbanzo wiki!
+# Welcome to the stunning-garbanzo wiki!
 
 ## Background
 
