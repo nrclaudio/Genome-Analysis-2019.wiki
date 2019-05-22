@@ -67,7 +67,7 @@ identified?
 
 If we take a look at the output of FastQC:
 
-Pair reads 1|  Pair reads 2
+
 :-------------------------:|:-------------------------:
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_01.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_02.png)
 
