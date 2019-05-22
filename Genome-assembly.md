@@ -85,3 +85,6 @@ Adaptor content pair 1             |  Adaptor content pair 2
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_01-3.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_02-3.png)
 
 This, and the fact that the quality scores (first two plots) didn't drop too much, I decided not to trim my reads and use them as they are.
+
+# Illumina reads alignment to the assembly
+
