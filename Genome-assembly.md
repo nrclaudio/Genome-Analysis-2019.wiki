@@ -67,9 +67,8 @@ identified?
 
 If we take a look at the output of FastQC:
 
+![alt-text-1](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_01.png) ![alt-text-2](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_02.png)
 
-:-------------------------:|:-------------------------:
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_01.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_02.png)
 
 
 
