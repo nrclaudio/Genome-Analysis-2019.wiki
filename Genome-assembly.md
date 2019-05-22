@@ -67,6 +67,8 @@ identified?
 
 If we take a look at the output of FastQC:
 
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_01.png)
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQ_Illumina_02.png)
 
 Both figures are showing quantiles referring to the distribution of the quality scores per base. We can see how on the second figure (representing the the second pair of the reads) the quality scores at the end have more deviation (represented by bigger quantiles), meaning there is a lot of variability between the read's quality. This will probably be due to the sequencing technology used with Illumina sequencers: sequencing by synthesis. As the nucleotides are incorporated to the molecule, some molecules in the flowcell will fail to incorporate those. This will create out-synced molecules that at the end of the sequencing run will receive a faded or less intense light signal and therefore can be miss-called. 
 
