@@ -95,6 +95,6 @@ As we've seen in [this section](https://github.com/Slakky/stunning-garbanzo/wiki
 In order to align the short reads to the assembly I used `bwa-mem`, which needs an indexed `.fasta` file as input. This will create a collection of reads that bwa uses to create the alignment. The command to run bwa-men is the following:
 
 ```bash
-bwa index <.fasta file>
-bwa mem -M -p bwa -t 2 <indexed fasta> <reads_1> <reads_2>  > alignment.sam
+bwa index \.fasta file\
+bwa mem -M -p bwa -t 2 \indexed fasta\ \reads_1\ \reads_2\  > alignment.sam
 ```
