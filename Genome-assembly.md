@@ -50,3 +50,16 @@ Because the less accurate nature of long reads, nowadays we mostly follow an hyb
 But first we need to make sure that our reads have enough quality to proceed with the analysis (adapter content, GC content, length...), all this parameters would jeopardise our assembly.
 
 ## FastQC quality check
+
+The command used to run FastQC is pretty simple and strightforward
+
+```bash
+fastqc *_Illumina_* -o /path/to/results/
+```
+
+- What is the structure of a FASTQ file?
+- How is the quality of the data stored in the FASTQ files? How are paired reads
+identified?
+- How is the quality of your data?
+- What can generate the issues you observe in your data? Can these cause any
+problems during subsequent analyses?
