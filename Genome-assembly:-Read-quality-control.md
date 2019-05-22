@@ -1,10 +1,4 @@
-# Assembly correction with Illumina short reads
-
-Because the less accurate nature of long reads, nowadays we mostly follow an hybrid assembly approach. That is assembling with long reads (in our case PacBio reads) and then correcting the assembly with accurate but less resolutive short reads (in our case Illumina reads). 
-
-But first we need to make sure that our reads have enough quality to proceed with the analysis (adapter content, GC content, length...), all this parameters would jeopardise our assembly.
-
-## FastQC quality check
+# FastQC quality check
 
 The command used to run FastQC is pretty simple and straightforward
 
