@@ -104,6 +104,11 @@ bwa mem -M -p bwa -t 2 \indexed fasta\ \reads_1\ \reads_2\  > alignment.sam
 samtools view -Sb alignment.sam > alignment.bam
 samtools sort alignment.bam
 ```
+
+
+-What is the structure of a SAM file, and how does it relate to a BAM file?
+> A SAM file is an alignment file containing coordinates for every sequence of length N of DNA that aligns to the reference. It also contains some additional information related to the quality of the alignment. On the other hand, a BAM file is the binary compressed binary representation of the SAM file. 
+
 # Assembly correction with Pilon
 
 As this hybrid assembly approach is broadly used, there are plenty of tools available that can correct an assembly  with some extra alignment information. In my case I used `Pilon` which takes as input the assembled fasta as well as the alignment file generated with the short Illumina reads mapped against this assembly. Pilon uses read alignment analysis to identify inconsistencies between the input genome and the evidence in the reads. It then attempts to make improvements to the input genome.
