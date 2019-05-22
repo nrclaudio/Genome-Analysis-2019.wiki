@@ -63,5 +63,9 @@ fastqc *_Illumina_* -o /path/to/results/
 identified?
 > The data is stored as ASCII characters. These characters can be translated into a number using either of the two quality scores available: phred33 or phred64. Paired end reads are identified in the identifier section of every sequence. In this string we can find information about the sequencing itself (flowcell, run etc.). If a read corresponds to a read pair (paired end reads) the header will contain either a 1 or a 2 at the end, specifying that the read is the first or second pair. 
 
+- How is the quality of your data?
+
+If we take a look at the output of FastQC:
+
 
 
