@@ -61,6 +61,7 @@ fastqc *_Illumina_* -o /path/to/results/
 > FASTQ stands for FASTA QUALITY and as its name suggests it contains information about the sequences (nucleotides) as well as the quality assigned to every nucleotide. The quality will vary depending on the sequencer and method used since those use different base calling algorithms and procedures that can lead to errors
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
-- How is the quality of your data?
-- What can generate the issues you observe in your data? Can these cause any
-problems during subsequent analyses?
+> The data is stored as ASCII characters. These characters can be translated into a number using either of the two quality scores available: phred33 or phred64. Paired end reads are identified in the identifier section of every sequence. In this string we can find information about the sequencing itself (flowcell, run etc.). If a read corresponds to a read pair (paired end reads) the header will contain either a 1 or a 2 at the end, specifying that the read is the first or second pair. 
+
+
+
