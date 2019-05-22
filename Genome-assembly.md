@@ -39,7 +39,7 @@ cat canu.04-04-2019.contigs.layout.tigInfo | tr "\\t" ","  > canu.04-04-2019.con
 
 As we can see we got a large contig (#tigID = 1) with high coverage. This probably corresponds to the whole bacterial chromosome, while the other contigs, smaller and with less coverage, correspond to the different plasmids of the bacteria.
 
-The chromosome is already circularized (as shown in the column sugCirc) so my initial idea of running `circlator` is discarded at this moment. The coverage seems good enough to keep the chromosome but we have a bunch of contigs with low coverage.
+The chromosome is already circularised (as shown in the column sugCirc) so my initial idea of running `circlator` is discarded at this moment. The coverage seems good enough to keep the chromosome but we have a bunch of contigs with low coverage.
 
 Now we can use the short length Illumina reads to correct the assembly. 
 
@@ -51,7 +51,7 @@ But first we need to make sure that our reads have enough quality to proceed wit
 
 ## FastQC quality check
 
-The command used to run FastQC is pretty simple and strightforward
+The command used to run FastQC is pretty simple and straightforward
 
 ```bash
 fastqc *_Illumina_* -o /path/to/results/
@@ -68,4 +68,4 @@ identified?
 If we take a look at the output of FastQC:
 
 
-
+Both figures are showing quantiles referring to the distribution of the quality scores per base. We can see how on the second figure (representing the the second pair of the reads) the quality scores at the end have more deviation (represented by bigger quantiles), meaning there is a lot of variability between the read's quality. This will probably be due to the sequencing technology used with Illumina sequencers: sequencing by synthesis. As the nucleotides are incorporated to the molecule, some molecules in the flowcell will fail to incorporate those. This will create out-synced molecules that at the end of the sequencing run will receive a faded or less intense light signal and therefore can be miss-called. 
