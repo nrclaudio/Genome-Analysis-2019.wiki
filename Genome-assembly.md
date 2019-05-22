@@ -88,3 +88,13 @@ This, and the fact that the quality scores (first two plots) didn't drop too muc
 
 # Illumina reads alignment to the assembly
 
+Because the less accurate nature of long reads, nowadays we mostly follow an hybrid assembly approach. That is, assembling with long reads (in our case PacBio reads) and then correcting the assembly with accurate but less resolutive short reads (in our case Illumina reads). 
+
+As we've seen in [this section](https://github.com/Slakky/stunning-garbanzo/wiki/Genome-assembly:-Read-quality-control), the quality of the Illumina reads according to my criteria is enough to proceed further with the analyses without trimming. 
+
+In order to align the short reads to the assembly I used `bwa-mem`, which needs an indexed `.fasta` file as input. This will create a collection of reads that bwa uses to create the alignment. The command to run bwa-men is the following:
+
+```bash
+bwa index <.fasta file>
+bwa mem -M -p bwa -t 2 <indexed fasta> <reads_1> <reads_2>  > alignment.sam
+```
