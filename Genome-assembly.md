@@ -98,3 +98,9 @@ In order to align the short reads to the assembly I used `bwa-mem`, which needs 
 bwa index \.fasta file\
 bwa mem -M -p bwa -t 2 \indexed fasta\ \reads_1\ \reads_2\  > alignment.sam
 ```
+`.sam` alignment files are not compiled and weight a lot, because of this, we need to convert it to `.bam` format, sort it() and then index it again. With that purpose I used `samtools`:
+
+```bash
+samtools view -Sb alignment.sam > alignment.bam
+samtools sort alignment.bam
+```
