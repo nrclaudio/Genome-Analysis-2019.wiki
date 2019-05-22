@@ -104,3 +104,12 @@ bwa mem -M -p bwa -t 2 \indexed fasta\ \reads_1\ \reads_2\  > alignment.sam
 samtools view -Sb alignment.sam > alignment.bam
 samtools sort alignment.bam
 ```
+# Assembly correction with Pilon
+
+As this hybrid assembly approach is broadly used, there are plenty of tools available that can correct an assembly  with some extra alignment information. In my case I used `Pilon` which takes as input the assembled fasta as well as the alignment file generated with the short Illumina reads mapped against this assembly. Pilon uses read alignment analysis to identify inconsistencies between the input genome and the evidence in the reads. It then attempts to make improvements to the input genome.
+
+```bash
+pilon --genome assembly.fasta --frags alignment.bam --outoput pilon_output --fix all --threads 2 --changes --verbose
+```
+
+
