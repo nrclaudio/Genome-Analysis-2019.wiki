@@ -1,0 +1,44 @@
+# Canu assembly with PacBio reads
+
+In order to assemble the _Enterococcus faecium_ genome we are going to first use PacBio long reads (already available and softlinked on the `projectdata` folder). Since we are working with such a relatively small genome, having long reads will allow us to assemble the genome with a low number of contigs. 
+
+We use [Canu](https://canu.readthedocs.io/en/latest/) instead of Celera, which is the assembler used in the original paper. This allow us to skip the previous processing steps of quality check and trimming, since the assembler does that for us. 
+
+This software, unlike others used in this pipeline can take as input a folder where all the reads are located, this makes it easier to run the code, because we can simply run:
+
+```bash
+canu -p canu.04-04-2019 -d canu_outdir.04-04-2019 genomeSize=3.1m -pacbio-raw /home/clno2215/stunning-garbanzo/data/genomics/raw_data/*_PacBio_* 
+```
+The output of the program will be located in the `canu.04-04-2019`, as specified on the command. If we take a look at the most relevant output files from `Canu`:
+
+-canu.04-04-2019.contigs.fasta 
+-canu.04-04-2019.contigs.gfa 
+-canu.04-04-2019.contigs.layout 
+-canu.04-04-2019.contigs.layout.tigInfo 
+-canu.04-04-2019.correctedReads.fasta.gz 
+-canu.04-04-2019.trimmedReads.fasta.gz 
+-canu.04-04-2019.unassembled.fasta 
+
+If we inspect `canu.04-04-2019.contigs.layout.tigInfo`, we will get useful information about our assembly:
+
+```bash
+cat canu.04-04-2019.contigs.layout.tigInfo | tr "\\t" ","  > canu.04-04-2019.contigs.layout.tigInfo.csv
+```
+
+|#tigID|tigLen                       |coordType|covStat                                      |coverage|tigClass|sugRept|sugCirc|numChildren|
+|------|-----------------------------|---------|---------------------------------------------|--------|--------|-------|-------|-----------|
+|1     |2773595                      |ungapped |3547.40                                      |36.21   |contig  |no     |yes    |12040      |
+|19    |40016                        |ungapped |47.43                                        |28.58   |contig  |no     |yes    |143        |
+|20    |44600                        |ungapped |117.06                                       |10.52   |contig  |no     |no     |64         |
+|25    |12415                        |ungapped |13.89                                        |4.50    |contig  |no     |no     |7          |
+|27    |26279                        |ungapped |63.11                                        |5.99    |contig  |no     |no     |19         |
+|29    |11988                        |ungapped |18.16                                        |6.46    |contig  |no     |no     |11         |
+|86    |7860                         |ungapped |0.00                                         |1.00    |unassm  |no     |no     |1          |
+|87    |7338                         |ungapped |0.00                                         |1.00    |unassm  |no     |no     |1          |
+|88    |7628                         |ungapped |0.00                                         |1.00    |unassm  |no     |no     |1          |
+
+As we can see we got a large contig (#tigID = 1) with high coverage. This probably corresponds to the whole bacterial chromosome, while the other contigs, smaller and with less coverage, correspond to the different plasmids of the bacteria.
+
+The chromosome is already circularised (as shown in the column sugCirc) so my initial idea of running `circlator` is discarded at this moment. The coverage seems good enough to keep the chromosome but we have a bunch of contigs with low coverage.
+
+Now we can use the short length Illumina reads to correct the assembly. 
