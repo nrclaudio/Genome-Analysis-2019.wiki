@@ -58,6 +58,7 @@ fastqc *_Illumina_* -o /path/to/results/
 ```
 
 - What is the structure of a FASTQ file?
+> FASTQ stands for FASTA QUALITY and as its name suggests it contains information about the sequences (nucleotides) as well as the quality assigned to every nucleotide. The quality will vary depending on the sequencer and method used since those use different base calling algorithms and procedures that can lead to errors
 - How is the quality of the data stored in the FASTQ files? How are paired reads
 identified?
 - How is the quality of your data?
