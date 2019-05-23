@@ -160,4 +160,15 @@ Taking a look at the main report:
 | LG75             | 1                              | 
 
 
+N50 is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
+NG50 is the length for which the collection of all contigs of that length or longer covers at least half the reference genome.
+This metric is computed only if the reference genome is provided.
+
+N75 and NG75 are defined similarly to N50 but with 75 % instead of 50 %.
+
+L50 (L75, LG50, LG75) is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
+In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
+
+
+
 One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembly, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
