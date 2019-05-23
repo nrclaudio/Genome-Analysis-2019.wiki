@@ -137,7 +137,30 @@ quast.py assembly.fasta -R reference.fasta -o output_idr
 ```
 >Reference used: [Enterococcus faecium](https://www.ncbi.nlm.nih.gov/genome/?term=Enterococcus+faecium+DO).
 
-Out of Quast you get a lot of files. The most interesting ones are the report, the alignment coordinates of our contigs to the reference, the MUMmer plot and the coverage report. 
+Out of Quast you get a lot of files. The most interesting ones are the main report, the alignment report, and the MUMmer plot and the coverage report. 
+
+Taking a look at the main report:
+
+|                                                             | 
+|-------------------------------------------------------------| 
+| # contigs                    8                              | 
+| Largest contig               2773702                        | 
+| Total length                 3136314                        | 
+| Reference length             3168410                        | 
+| GC (%)                       37.79                          | 
+| Reference GC (%)             37.70                          | 
+| N50                          2773702                        | 
+| NG50                         2773702                        | 
+| N75                          2773702                        | 
+| NG75                         2773702                        | 
+| L50                          1                              | 
+| LG50                         1                              | 
+| L75                          1                              | 
+| LG75                         1                              | 
+
+
+
+
 
 
 
