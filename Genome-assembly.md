@@ -170,6 +170,13 @@ Taking a look at the main report:
 
 
 
+
+Cummulative length             |  GC content 
+:-------------------------:|:-------------------------:
+<img src="https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png" width="700">
+  |  <img src="https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_02.png" width="700">
+
+
 ***
 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)  
