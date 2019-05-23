@@ -210,6 +210,8 @@ Taking a look at the alignment report:
 
 ***
 
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png)  
+<img src="https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png" width="200">
+
+
 
 One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembly, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
