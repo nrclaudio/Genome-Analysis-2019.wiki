@@ -143,6 +143,13 @@ Taking a look at the main report:
 
 |                  |                                | 
 |------------------|--------------------------------| 
+| Genome fraction (%)      | 98.119                         | 
+| Duplication ratio        | 1.009                          | 
+| # N's per 100 kbp        | 0.00                           | 
+| # mismatches per 100 kbp | 3.89                           | 
+| # indels per 100 kbp     | 4.21                           | 
+| Largest alignment        | 2195416                        | 
+| Total aligned length     | 3136310                        | 
 | # contigs        | 8                              | 
 | Largest contig   | 2773702                        | 
 | Total length     | 3136314                        | 
@@ -160,13 +167,7 @@ Taking a look at the main report:
 | LG75             | 1                              | 
 | LG75             | 1                              | 
 | LG75             | 1                              | 
-| Genome fraction (%)      | 98.119                         | 
-| Duplication ratio        | 1.009                          | 
-| # N's per 100 kbp        | 0.00                           | 
-| # mismatches per 100 kbp | 3.89                           | 
-| # indels per 100 kbp     | 4.21                           | 
-| Largest alignment        | 2195416                        | 
-| Total aligned length     | 3136310                        | 
+
  
 
 * **N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
