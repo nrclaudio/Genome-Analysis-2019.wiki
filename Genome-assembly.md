@@ -140,7 +140,8 @@ quast.py assembly.fasta -R reference.fasta -o output_idr
 Out of Quast you get a lot of files. The most interesting ones are the main report, the alignment report, and the MUMmer plot and the coverage report. 
 
 Taking a look at the main report:
-|                  |                                | 
+
+
 |------------------|--------------------------------| 
 | # contigs        | 8                              | 
 | Largest contig   | 2773702                        | 
