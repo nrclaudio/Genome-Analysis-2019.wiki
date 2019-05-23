@@ -210,7 +210,7 @@ Taking a look at the alignment report:
 
 ***
 
-<img src="https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png" width="1200">
+<img src="https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png" width="3000">
 
 
 
