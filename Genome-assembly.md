@@ -127,4 +127,17 @@ One of the output files from `Pilon` is a file with all the changes made by Pilo
 
 * * tig00000019:27756-28038 tig00000019_pilon:27757-28039 GTGTAAACCTTTCTGTTACTCTT [...]
 
-# SPAdes assembly with Nanopore and Illumina reads
+# Assembly evaluation
+
+In order to know if my assembly has enough quality to proceed with it, I'm going to use `QUAST`. Quast is a pipeline program that uses several third party scripts to generally evaluate the quality of an assembly. I'd expect to ge at least a smaller number of contigs.
+
+To run Quast:
+```bash
+quast.py assembly.fasta -R reference.fasta -o output_idr
+```
+>Reference used: [Enterococcus faecium](https://www.ncbi.nlm.nih.gov/genome/?term=Enterococcus+faecium+DO).
+
+
+
+
+One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembly, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
