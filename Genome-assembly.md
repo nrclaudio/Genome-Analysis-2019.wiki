@@ -140,23 +140,26 @@ quast.py assembly.fasta -R reference.fasta -o output_idr
 Out of Quast you get a lot of files. The most interesting ones are the main report, the alignment report, and the MUMmer plot and the coverage report. 
 
 Taking a look at the main report:
+|                  |                                | 
+|------------------|--------------------------------| 
+| # contigs        | 8                              | 
+| Largest contig   | 2773702                        | 
+| Total length     | 3136314                        | 
+| Reference length | 3168410                        | 
+| GC (%)           | 37.79                          | 
+| Reference GC (%) | 37.70                          | 
+| N50              | 2773702                        | 
+| NG50             | 2773702                        | 
+| N75              | 2773702                        | 
+| NG75             | 2773702                        | 
+| L50              | 1                              | 
+| LG50             | 1                              | 
+| L75              | 1                              | 
+| LG75             | 1                              | 
 
-|                                                             | 
-|-------------------------------------------------------------| 
-| # contigs                    8                              | 
-| Largest contig               2773702                        | 
-| Total length                 3136314                        | 
-| Reference length             3168410                        | 
-| GC (%)                       37.79                          | 
-| Reference GC (%)             37.70                          | 
-| N50                          2773702                        | 
-| NG50                         2773702                        | 
-| N75                          2773702                        | 
-| NG75                         2773702                        | 
-| L50                          1                              | 
-| LG50                         1                              | 
-| L75                          1                              | 
-| LG75                         1                              | 
+> N50 is the length for which the collection of all contigs of that length or longer covers at least half an assembly
+> NG50 is the length for which the collection of all contigs of that length or longer covers at least half the reference genome
+> L50 the minimal number of contigs that cover half the assembly
 
 
 
