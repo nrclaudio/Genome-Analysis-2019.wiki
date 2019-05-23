@@ -137,10 +137,11 @@ quast.py assembly.fasta -R reference.fasta -o output_idr
 ```
 >Reference used: [Enterococcus faecium](https://www.ncbi.nlm.nih.gov/genome/?term=Enterococcus+faecium+DO).
 
-Out of Quast you get a lot of files. The most interesting ones are the main report, the alignment report, and the MUMmer plot and the coverage report. 
+Out of Quast you get a lot of files. The most interesting ones are the main report, the alignment report, and the MUMmer plot. 
 
 Taking a look at the main report:
 
+|                  |                                | 
 |------------------|--------------------------------| 
 | # contigs        | 8                              | 
 | Largest contig   | 2773702                        | 
@@ -157,15 +158,35 @@ Taking a look at the main report:
 | L75              | 1                              | 
 | LG75             | 1                              | 
 
+* **N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
 
-**N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
+* **NG50** is the length for which the collection of all contigs of that length or longer covers at least half the reference genome.
 
-**NG50** is the length for which the collection of all contigs of that length or longer covers at least half the reference genome.
+* **N75** and **NG75** are defined similarly to N50 but with 75 % instead of 50 %.
 
-**N75** and **NG75** are defined similarly to N50 but with 75 % instead of 50 %.
+* **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
+* In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
 
-**L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
-In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
+Taking a look at the alignment report:
+
+| Reference genome                                                           | My assembly       | 
+|----------------------------------------------------------------------------|-------------------| 
+| CP014529.1_Enterococcus_faecium_strain_E745__complete_genome               | tig00000001_pilon | 
+| CP014529.1_Enterococcus_faecium_strain_E745__complete_genome               | tig00000001_pilon | 
+| CP014531.1_Enterococcus_faecium_strain_E745_plasmid_pl2__complete_sequence | tig00000019_pilon | 
+| CP014531.1_Enterococcus_faecium_strain_E745_plasmid_pl2__complete_sequence | tig00000019_pilon | 
+| CP014534.1_Enterococcus_faecium_strain_E745_plasmid_pl5__complete_sequence | tig00000020_pilon | 
+| CP014533.1_Enterococcus_faecium_strain_E745_plasmid_pl4__complete_sequence | tig00000025_pilon | 
+| CP014535.1_Enterococcus_faecium_strain_E745_plasmid_pl6__complete_sequence | tig00000027_pilon | 
+| CP014532.1_Enterococcus_faecium_strain_E745_plasmid_pl3__complete_sequence | tig00000029_pilon | 
+| CP014532.1_Enterococcus_faecium_strain_E745_plasmid_pl3__complete_sequence | tig00000029_pilon | 
+| CP014532.1_Enterococcus_faecium_strain_E745_plasmid_pl3__complete_sequence | tig00000029_pilon | 
+| CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000464_pilon | 
+| CP014534.1_Enterococcus_faecium_strain_E745_plasmid_pl5__complete_sequence | tig00000464_pilon | 
+| CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000464_pilon | 
+| CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
+| CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
+
 
 
 
