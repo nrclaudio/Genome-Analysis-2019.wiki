@@ -208,6 +208,8 @@ Taking a look at the alignment report:
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 
 
+***
 
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png)  
 
 One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembly, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
