@@ -170,7 +170,12 @@ Taking a look at the main report:
 
 
 
+***
+
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)  
+
+***
+
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_02.png)
 
 * **N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
