@@ -187,6 +187,13 @@ Taking a look at the main report:
 
 Taking a look at the alignment report:
 
+***
+
+### Icarus plot
+
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png)
+
+
 | Reference genome                                                           | My assembly       | 
 |----------------------------------------------------------------------------|-------------------| 
 | CP014529.1_Enterococcus_faecium_strain_E745__complete_genome               | tig00000001_pilon | 
@@ -205,13 +212,8 @@ Taking a look at the alignment report:
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 
-
 ***
-
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png)
-
-***
-
+### MUMmer plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_04.png)
 
 
