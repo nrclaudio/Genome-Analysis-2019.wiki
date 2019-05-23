@@ -127,4 +127,4 @@ One of the output files from `Pilon` is a file with all the changes made by Pilo
 
 * * tig00000019:27756-28038 tig00000019_pilon:27757-28039 GTGTAAACCTTTCTGTTACTCTT [...]
 
-
+# SPAdes assembly with Nanopore and Illumina reads
