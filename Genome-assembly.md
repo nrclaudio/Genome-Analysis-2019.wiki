@@ -142,6 +142,7 @@ Out of Quast you get a lot of files. The most interesting ones are the main repo
 Taking a look at the main report:
 
 
+|                  |                                | 
 |------------------|--------------------------------| 
 | # contigs        | 8                              | 
 | Largest contig   | 2773702                        | 
@@ -157,12 +158,6 @@ Taking a look at the main report:
 | LG50             | 1                              | 
 | L75              | 1                              | 
 | LG75             | 1                              | 
-
-
-
-
-
-
 
 
 One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembly, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
