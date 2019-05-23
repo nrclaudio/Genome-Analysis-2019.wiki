@@ -137,6 +137,7 @@ quast.py assembly.fasta -R reference.fasta -o output_idr
 ```
 >Reference used: [Enterococcus faecium](https://www.ncbi.nlm.nih.gov/genome/?term=Enterococcus+faecium+DO).
 
+Out of Quast you get a lot of files. The most interesting ones are the report, the alignment coordinates of our contigs to the reference, the MUMmer plot and the coverage report. 
 
 
 
