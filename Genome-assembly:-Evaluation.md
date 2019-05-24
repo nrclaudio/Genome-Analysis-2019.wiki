@@ -44,8 +44,7 @@ Taking a look at the main report:
 
 * **N75** and **NG75** are defined similarly to N50 but with 75 % instead of 50 %.
 
-* **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
-* In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
+* **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75). In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
 
 
 ### Cummulative length plot
