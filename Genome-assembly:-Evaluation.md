@@ -38,13 +38,6 @@ Taking a look at the main report:
 | LG75             | 1                              | 
 
 
-
-### Cummulative length plot
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)
-
-### GC content plot
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_02.png)
-
 * **N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
 
 * **NG50** is the length for which the collection of all contigs of that length or longer covers at least half the reference genome.
@@ -53,6 +46,13 @@ Taking a look at the main report:
 
 * **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
 * In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
+
+
+### Cummulative length plot
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)
+
+### GC content plot
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_02.png)
 
 Taking a look at the alignment report:
 
