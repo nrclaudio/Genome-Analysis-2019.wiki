@@ -46,8 +46,9 @@ Taking a look at the main report:
 
 * **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75). In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
 
+I've covered 98% percent of the reference genome length (3,16 Mb) with this assembly. The duplication ratio (1) is what we would've expected from a prokaryotic organism with a single copy genome (haploid). 
 
-### Cummulative length plot
+## Cummulative length plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)
 
 ### GC content plot
