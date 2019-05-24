@@ -74,7 +74,7 @@ If we take a look at the output of FastQC:
 
 Both figures are showing quantiles referring to the distribution of the quality scores per base. We can see how on the second figure (representing the the second pair of the reads) the quality scores at the end have more deviation (represented by bigger quantiles), meaning there is a lot of variability between the read's quality. This will probably be due to the sequencing technology used with Illumina sequencers: sequencing by synthesis. As the nucleotides are incorporated to the molecule, some molecules in the flowcell will fail to incorporate those. This will create out-synced molecules that at the end of the sequencing run will receive a faded or less intense light signal and therefore can be miss-called. 
 
-If, instead, we take a look at the GC content and adaptor content of the reads, we can see that both contents are consistent between the pairs of reads.
+If, instead, we take a look at the GC content and adaptor content of the reads, we can see that both contents are consistent between the pairs of reads. Moreover there seems to be no adaptors on the reads, which means they've probably been already trimmed.
 
 GC content pair 1             |  GC content pair 2
 :-------------------------:|:-------------------------:
