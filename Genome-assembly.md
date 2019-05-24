@@ -185,6 +185,10 @@ Taking a look at the main report:
 * **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
 * In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
 
+
+I've covered 98% percent of the reference genome length (3,16 Mb) with this assembly. The duplication ratio (1) is what we would've expected from a prokaryotic organism with a single copy genome (haploid). The number of indels and mismatches is reasonably low. N50 and L50 values are good as well. N50 is 2773702 which refers to the biggest contig I got from the assembler that maps to the whole bacterial chromosome, this contig itself covers more than half of the whole genome, so makes sense that the L50 value is 1. 
+
+
 Taking a look at the alignment report:
 
 ***
