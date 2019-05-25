@@ -244,21 +244,21 @@ As we can see on the plot, the worst part of my assembly is the one correspondin
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 
-The identification of the plasmids was successful after the assembly (which was one of the extra analyses proposed), although as I said earlier and as is depicted on the following results, the 6th plasmid it's not been fully reconstructed:
+The identification of the plasmids was successful after the assembly (which was one of the extra analyses proposed), although as I said earlier and as is depicted on the following results, the 6th plasmid it's not been fully reconstructed (less than 50%):
 
 * **Complete genome** (total length: 2765010 bp, maximal covered length: 2765010 bp)
 
-* **Plasmid 1 ** (total length: 223688 bp, maximal covered length: 213065 bp)
+* **Plasmid 1** (total length: 223688 bp, maximal covered length: 213065 bp)
 
-* **Plasmid 2 ** (total length: 9310 bp, maximal covered length: 9310 bp)
+* **Plasmid 2** (total length: 9310 bp, maximal covered length: 9310 bp)
 
-* **Plasmid 3 ** (total length: 32423 bp, maximal covered length: 32423 bp)
+* **Plasmid 3** (total length: 32423 bp, maximal covered length: 32423 bp)
 
-* **Plasmid 4 ** (total length: 17254 bp, maximal covered length: 12280 bp)
+* **Plasmid 4** (total length: 17254 bp, maximal covered length: 12280 bp)
 
-* **Plasmid 5 ** (total length: 55167 bp, maximal covered length: 50452 bp)
+* **Plasmid 5** (total length: 55167 bp, maximal covered length: 50452 bp)
 
-* **Plasmid 6 ** (total length: 65558 bp, maximal covered length: 26288 bp)
+* **Plasmid 6** (total length: 65558 bp, maximal covered length: 26288 bp)
 
 ***
 ### MUMmer plot
