@@ -102,6 +102,10 @@ In order to align the short reads to the assembly I used `bwa-mem`, which needs 
 bwa index \.fasta file\
 bwa mem -M -p bwa -t 2 \indexed fasta\ \reads_1\ \reads_2\  > alignment.sam
 ```
+
+```bash
+bwa mem -M -p bwa -t 2 assembly_indx.fasta Illumina_1.fq.gz Illumina_2.fq.gz
+```
 `.sam` alignment files are not compiled and weight a lot, because of this, we need to convert it to `.bam` format, sort it(sort alignments by leftmost coordinates) and then index it again. With that purpose I used `samtools`:
 
 ```bash
