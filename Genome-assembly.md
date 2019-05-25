@@ -167,8 +167,8 @@ Taking a look at the main report:
 | N75                         | -              | 2773702     | 
 | NG75                        | -              | 2773702     | 
 | L50                         | 1              | 1           | 
-| LG50                        | 1              | 1           | 
-| L75                         | -              | 1           | 
+| LG50                        | -             | 1           | 
+| L75                         | 1              | 1           | 
 | LG75                        | -              | 1           | 
 | # misassemblies             | -              | 7           | 
 | # misassembled contigs      | -              | 5           | 
