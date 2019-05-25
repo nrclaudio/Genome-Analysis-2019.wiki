@@ -177,8 +177,8 @@ Taking a look at the main report:
 | # unaligned mis. contigs    | -              | 0           | 
 | # unaligned contigs         | -              | 0 + 0 part  | 
 | Unaligned length            | -              | 0           | 
-| Genome fraction (%)         | -              | 98119       | 
-| Duplication ratio           | -              | 1009        | 
+| Genome fraction (%)         | -              | 98.119       | 
+| Duplication ratio           | -              | 1.009        | 
 | # N's per 100 kbp           | -              | 0.00        | 
 | # mismatches per 100 kbp    | -              | 3.89        | 
 | # indels per 100 kbp        | -              | 4.21        | 
