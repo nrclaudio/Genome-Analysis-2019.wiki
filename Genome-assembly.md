@@ -193,11 +193,11 @@ Taking a look at the main report of the analysis of both assemblies:
 | LA75                        | -              | 2           | 
 | LGA75                       | -              | 2           | 
 
-We can see that the main difference is that while I got 8 contigs out of my assembler, the paper assembly has 7 contigs. The authors of the paper were able to reconstruct the main chromosome with one large contig (I was able as well) and the rest of the contigs corresponded to the other plasmids this bacteria has. I have one additional contig, probably due to an increased number of gaps in the assembly that `Canu` was not able to resolve. The reasons behind this phenomena can be multiple:
+We can see that the main difference is that while I got 8 contigs out of my assembler, the paper assembly has 7 contigs. The authors of the paper were able to reconstruct the main chromosome with one large contig (I was able as well) and the rest of the contigs corresponded to the other plasmids this bacteria has. I have one additional contig, probably due to an increased number of gaps in the assembly that `Canu` was not able to resolve. Moreover, while the author's assembly has 4 contigs bigger than 50000 bp, I have only 2. The reasons behind this phenomena can be multiple:
 
--I used `Canu` while the authors used `Celera`. 
--The decision of not trimming my Illumina reads might have affected the overall assembly, although that's unlikely since the rest of my colleagues got the same number of contigs even after trimming the reads.
--The options I used to run `Canu` or `Pilon` was not strict enough with the processing, hence loosing precision. 
+* I used `Canu` while the authors used `Celera`.
+* The decision of not trimming my Illumina reads might have affected the overall assembly, although that's unlikely since the rest of my colleagues got the same number of contigs even after trimming the reads.
+* The options I used to run `Canu` or `Pilon` were not strict enough with the processing, hence I lost precision. 
 
 ### Cummulative length plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)
