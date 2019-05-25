@@ -11,7 +11,7 @@ canu -p canu.04-04-2019 -d canu_outdir.04-04-2019 genomeSize=3.1m -pacbio-raw /h
 ```
 
 ```bash
-canu -d canu_out genomeSize=3.1m -pacbio-raw PacBio_reads.fq.gz 
+canu genomeSize=3.1m -pacbio-raw PacBio.fq.gz 
 ```
 The output of the program will be located in the `canu.04-04-2019`, as specified on the command. If we take a look at the most relevant output files from `Canu`:
 
