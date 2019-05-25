@@ -141,33 +141,57 @@ Out of Quast you get a lot of files. The most interesting ones are the main repo
 
 Taking a look at the main report:
 
-|                  |                                | 
-|------------------|--------------------------------| 
-| Genome fraction (%)      | 98.119                         | 
-| Duplication ratio        | 1.009                          | 
-| # N's per 100 kbp        | 0.00                           | 
-| # mismatches per 100 kbp | 3.89                           | 
-| # indels per 100 kbp     | 4.21                           | 
-| Largest alignment        | 2195416                        | 
-| Total aligned length     | 3136310                        | 
-| # contigs        | 8                              | 
-| Largest contig   | 2773702                        | 
-| Total length     | 3136314                        | 
-| Reference length | 3168410                        | 
-| GC (%)           | 37.79                          | 
-| Reference GC (%) | 37.70                          | 
-| N50              | 2773702                        | 
-| NG50             | 2773702                        | 
-| N75              | 2773702                        | 
-| NG75             | 2773702                        | 
-| L50              | 1                              | 
-| LG50             | 1                              | 
-| L75              | 1                              | 
-| LG75             | 1                              | 
-| LG75             | 1                              | 
-| LG75             | 1                              | 
-| LG75             | 1                              | 
-
+|                             |                |             | 
+|-----------------------------|----------------|-------------| 
+| Assembly                    | Paper assembly | My assembly | 
+| # contigs (>= 0 bp)         | 7              | 8           | 
+| # contigs (>= 1000 bp)      | 7              | 8           | 
+| # contigs (>= 5000 bp)      | 7              | 8           | 
+| # contigs (>= 10000 bp)     | 6              | 7           | 
+| # contigs (>= 25000 bp)     | 5              | 5           | 
+| # contigs (>= 50000 bp)     | 4              | 2           | 
+| Total length (>= 0 bp)      | 3168410        | 3136314     | 
+| Total length (>= 1000 bp)   | 3168410        | 3136314     | 
+| Total length (>= 5000 bp)   | 3168410        | 3136314     | 
+| Total length (>= 10000 bp)  | 3159100        | 3128014     | 
+| Total length (>= 25000 bp)  | 3141846        | 3103592     | 
+| Total length (>= 50000 bp)  | 3109423        | 2992679     | 
+| # contigs                   | 7              | 8           | 
+| Largest contig              | 2765010        | 2773702     | 
+| Total length                | 3168410        | 3136314     | 
+| Reference length            | 2765010        | 3168410     | 
+| GC (%)                      | 37.70          | 37.79       | 
+| Reference GC (%)            | -              | 37.70       | 
+| N50                         | 2765010        | 2773702     | 
+| NG50                        | 2765010        | 2773702     | 
+| N75                         | -              | 2773702     | 
+| NG75                        | -              | 2773702     | 
+| L50                         | 1              | 1           | 
+| LG50                        | 1              | 1           | 
+| L75                         | -              | 1           | 
+| LG75                        | -              | 1           | 
+| # misassemblies             | -              | 7           | 
+| # misassembled contigs      | -              | 5           | 
+| Misassembled contigs length | -              | 3052985     | 
+| # local misassemblies       | -              | 0           | 
+| # unaligned mis. contigs    | -              | 0           | 
+| # unaligned contigs         | -              | 0 + 0 part  | 
+| Unaligned length            | -              | 0           | 
+| Genome fraction (%)         | -              | 98119       | 
+| Duplication ratio           | -              | 1009        | 
+| # N's per 100 kbp           | -              | 0.00        | 
+| # mismatches per 100 kbp    | -              | 3.89        | 
+| # indels per 100 kbp        | -              | 4.21        | 
+| Largest alignment           | -              | 2195416     | 
+| Total aligned length        | -              | 3136310     | 
+| NA50                        | -              | 2195416     | 
+| NGA50                       | -              | 2195416     | 
+| NA75                        | -              | 578286      | 
+| NGA75                       | -              | 578286      | 
+| LA50                        | -              | 1           | 
+| LGA50                       | -              | 1           | 
+| LA75                        | -              | 2           | 
+| LGA75                       | -              | 2           | 
 
 
 ### Cummulative length plot
