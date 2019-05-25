@@ -129,7 +129,7 @@ One of the output files from `Pilon` is a file with all the changes made by Pilo
 
 # Assembly evaluation
 
-In order to know if my assembly has enough quality to proceed with it, I'm going to use `QUAST`. Quast is a pipeline program that uses several third party scripts to generally evaluate the quality of an assembly. I'd expect to ge at least a smaller number of contigs.
+In order to know if my assembly has enough quality to proceed with it, I'm going to use `QUAST`. Quast is a pipeline program that uses several third party scripts to generally evaluate the quality of an assembly. I'd expect to ge at least a smaller number of contigs. 
 
 To run Quast:
 ```bash
@@ -139,7 +139,7 @@ quast.py assembly.fasta -R reference.fasta -o output_idr
 
 Out of Quast you get a lot of files. The most interesting ones are the main report, the alignment report, and the MUMmer plot. 
 
-Taking a look at the main report:
+Taking a look at the main report of the analysis of both assemblies:
 
 |                             |                |             | 
 |-----------------------------|----------------|-------------| 
@@ -193,6 +193,11 @@ Taking a look at the main report:
 | LA75                        | -              | 2           | 
 | LGA75                       | -              | 2           | 
 
+We can see that the main difference is that while I got 8 contigs out of my assembler, the paper assembly has 7 contigs. The authors of the paper were able to reconstruct the main chromosome with one large contig (I was able as well) and the rest of the contigs corresponded to the other plasmids this bacteria has. I have one additional contig, probably due to an increased number of gaps in the assembly that `Canu` was not able to resolve. The reasons behind this phenomena can be multiple:
+
+-I used `Canu` while the authors used `Celera`. 
+-The decision of not trimming my Illumina reads might have affected the overall assembly, although that's unlikely since the rest of my colleagues got the same number of contigs even after trimming the reads.
+-The options I used to run `Canu` or `Pilon` was not strict enough with the processing, hence loosing precision. 
 
 ### Cummulative length plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_01.png)
