@@ -193,6 +193,15 @@ Taking a look at the main report of the analysis of both assemblies:
 | LA75                        | -              | 2           | 
 | LGA75                       | -              | 2           | 
 
+* **N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
+
+* **NG50** is the length for which the collection of all contigs of that length or longer covers at least half the reference genome.
+
+* **N75** and **NG75** are defined similarly to N50 but with 75 % instead of 50 %.
+
+* **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
+* In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
+
 We can see that the main difference is that while I got 8 contigs out of my assembler, the paper assembly has 7 contigs. The authors of the paper were able to reconstruct the main chromosome with one large contig (I was able as well) and the rest of the contigs corresponded to the other plasmids this bacteria has. I have one additional contig, probably due to an increased number of gaps in the assembly that `Canu` was not able to resolve. Moreover, while the author's assembly has 4 contigs bigger than 50000 bp, I have only 2. The reasons behind this phenomena can be multiple:
 
 * I used `Canu` while the authors used `Celera`.
@@ -205,14 +214,7 @@ We can see that the main difference is that while I got 8 contigs out of my asse
 ### GC content plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_02.png)
 
-* **N50** is the length for which the collection of all contigs of that length or longer covers at least half an assembly.
 
-* **NG50** is the length for which the collection of all contigs of that length or longer covers at least half the reference genome.
-
-* **N75** and **NG75** are defined similarly to N50 but with 75 % instead of 50 %.
-
-* **L50 (L75, LG50, LG75)** is the number of contigs equal to or longer than N50 (N75, NG50, NG75)
-* In other words, L50, for example, is the minimal number of contigs that cover half the assembly.
 
 
 I've covered 98% percent of the reference genome length (3,16 Mb) with this assembly. The duplication ratio (1) is what we would've expected from a prokaryotic organism with a single copy genome (haploid). The number of indels and mismatches is reasonably low. N50 and L50 values are good as well. N50 is 2773702 which refers to the biggest contig I got from the assembler that maps to the whole bacterial chromosome, this contig itself covers more than half of the whole genome, so makes sense that the L50 value is 1. 
