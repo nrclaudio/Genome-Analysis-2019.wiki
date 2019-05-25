@@ -224,6 +224,7 @@ Taking a look at the alignment report:
 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_03.png)
 
+As we can see on the plot, the worst part of my assembly is the one corresponding to the plasmids, where we can find some misassembled blocks. Even though those are not present on the paper's assembly, that's possibly because they were able to correct the assembly with the contigs from another assembler (`SPADes`) and gap closing PCRs. Nonetheless the results are quite promising since I can reconstruct the whole chromosome as well as 5 more plasmids, the 6th plasmid needs a little bit more of manual handling [future reference]().
 
 | Reference genome                                                           | My assembly       | 
 |----------------------------------------------------------------------------|-------------------| 
@@ -243,10 +244,26 @@ Taking a look at the alignment report:
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 | CP014530.1_Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence | tig00000465_pilon | 
 
+The identification of the plasmids was successful after the assembly (which was one of the extra analyses proposed), although as I said earlier and as is depicted on the following results, the 6th plasmid it's not been fully reconstructed:
+
+* Enterococcus_faecium_strain_E745__complete_genome (total length: 2765010 bp, maximal covered length: 2765010 bp)
+
+* Enterococcus_faecium_strain_E745_plasmid_pl1__complete_sequence (total length: 223688 bp, maximal covered length: 213065 bp)
+
+* Enterococcus_faecium_strain_E745_plasmid_pl3__complete_sequence (total length: 9310 bp, maximal covered length: 9310 bp)
+
+* Enterococcus_faecium_strain_E745_plasmid_pl2__complete_sequence (total length: 32423 bp, maximal covered length: 32423 bp)
+
+* Enterococcus_faecium_strain_E745_plasmid_pl4__complete_sequence (total length: 17254 bp, maximal covered length: 12280 bp)
+
+* Enterococcus_faecium_strain_E745_plasmid_pl5__complete_sequence (total length: 55167 bp, maximal covered length: 50452 bp)
+
+* Enterococcus_faecium_strain_E745_plasmid_pl6__complete_sequence (total length: 65558 bp, maximal covered length: 26288 bp)
+
 ***
 ### MUMmer plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_04.png)
 
+There are two major missalignments (top left and right corners) between my assembly and the paper's. The first one is expected since we are assembling a circular genome and the assembler might have taken the origin from a different position than in the author's assembly. The other event is more worrying but it's something we already knew from the previous reports, my plasmids are not properly assembled according to the reference assembly (top right corner). 
 
-
-One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembly, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
+One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembler, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
