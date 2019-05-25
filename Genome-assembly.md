@@ -9,6 +9,10 @@ This software, unlike others used in this pipeline can take as input a folder wh
 ```bash
 canu -p canu.04-04-2019 -d canu_outdir.04-04-2019 genomeSize=3.1m -pacbio-raw /home/clno2215/stunning-garbanzo/data/genomics/raw_data/*_PacBio_* 
 ```
+
+```bash
+canu -d canu_out genomeSize=3.1m -pacbio-raw PacBio_reads.fq.gz 
+```
 The output of the program will be located in the `canu.04-04-2019`, as specified on the command. If we take a look at the most relevant output files from `Canu`:
 
 -canu.04-04-2019.contigs.fasta 
