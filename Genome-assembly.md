@@ -273,5 +273,3 @@ The identification of the plasmids was successful after the assembly (which was 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_04.png)
 
 There are two major missalignments (top left and right corners) between my assembly and the paper's. The first one is expected since we are assembling a circular genome and the assembler might have taken the origin from a different position than in the author's assembly. The other event is more worrying but it's something we already knew from the previous reports, my plasmids are not properly assembled according to the reference assembly (top right corner). 
-
-One of the extra analyses proposed on the lab manual is to assemble the Nanopore and Illumina reads with `SPAdes`.  Spades is an hybrid assembler, meaning that it can take as input a combination of long and short reads. Why are we doing this? 
