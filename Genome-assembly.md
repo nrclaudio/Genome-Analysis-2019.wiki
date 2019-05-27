@@ -383,4 +383,4 @@ Even though the assembly is not as good as we'd have wished, the usability of it
 ### MUMmer plot
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/Quast_Pilon_04.png)
 
-It seems like the misassemblis and rearrangements haven't changed compared to the previous assembly.  
+It seems like the misassemblies and rearrangements haven't changed compared to the previous assembly.  
