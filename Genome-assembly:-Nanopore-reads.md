@@ -8,7 +8,7 @@ To run SPAdes:
 spades.py -t 2 --nanopore Nanopore.fasta.gz  -1 Illumina_1_clean.fq.gz -2 Illumina_2_clean.fq.gz 
 ```
 
-# Assembly evaluation
+# Nanopore assembly evaluation
 
 By repeating the same evaluation procedure as in the Canu assembly (running `Quast`), I got these results for the Nanopore assembly:
 
