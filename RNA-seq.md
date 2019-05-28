@@ -4,7 +4,7 @@
 
 Before mapping the paired-end Illumina reads to the genome we have to check their quality. To do so, againg, I used FastQC:
 
-Quality score before trimming             |  Quality score before trimming
+Quality score before trimming             |  Adaptor content before trimming
 :-------------------------:|:-------------------------:
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_01.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_02.png)
 
@@ -15,7 +15,7 @@ trimmomatic PE -phred33 pair_1.fastq.gz pair_2.fastq.gz pairedout_pair_1.fq.gz u
 ```
 Then, I ran again FastQC to see if something changed in the reads I got from Trimmomatic:
 
-Adaptor content after trimming             |  Adaptor content after trimming
+Quality score after trimming             |  Adaptor content after trimming
 :-------------------------:|:-------------------------:
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_03.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_04.png)
 
