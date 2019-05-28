@@ -51,7 +51,7 @@ They want to prove that the strain they are analyzing (E745) is part of the A-1 
 
 3. RNA-seq
     - Strand-specific library generation with ScriptSeq
-        > What is a strand-specific library?
+        > What is a strand-specific library? It's a library that gives us information of what strand of the DNA is the read coming from
     - Illumina HiSeq 2500 100 bp pair-end sequence amplified RNA-seq libraries were aligned to the genome
         + 3217 transcription units identified, including 651 operons
         + 860 (q<0.001 and fold >2 or <0.5) different expression between conditions
