@@ -2,6 +2,8 @@
 
 ## Experimental design
 
+I compared the expression level of a _mariner_ transposon mutant library. The experiment had 3 biological replicates per condition (Heat Inactivated Human Serum and BHI). The libraries for sequencing were generated using 50 bp single-end protocols.
+
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/ED_Tnseq.png)
 ## Analysis
 
