@@ -2,6 +2,9 @@
 
 ## Experimental design
 
+I compared the expression level of transcripts between two conditions (Human Serum and BHI). The experiment had 3 biological replicates per condition. The libraries for sequencing were generated using 100 bp paired-end strand-specific protocols.
+
+
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/ED_RNAseq.png)
 
 ## Reads quality check and trimming
