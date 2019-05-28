@@ -43,3 +43,10 @@ samtools sort alignment.bam
 samtools index alignment.bam
 rm alignment.sam
 ```
+
+- What potential issues can cause mRNA reads not to map properly to gene in the
+chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects?
+>Mapping problems between mRNA reads and the genome can either underestimate or overestimate the read counts of a given gene, hence affecting the differential expression analysis afterwards. This problem is more accused in eukaryotes than in prokaryotes because of the differences in RNA processing and intron and exon contents. 
+- Do you see big differences between replicates?
+>There are currently no major differences in the mapping of the three biological replicates. This doesn't give us major information since the problems might come once we've done the differential expression analysis. 
