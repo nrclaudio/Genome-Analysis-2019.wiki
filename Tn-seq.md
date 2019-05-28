@@ -2,6 +2,7 @@
 
 ## Experimental design
 
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/ED_Tnseq.png)
 ## Analysis
 
 The analysis with the Tn-seq data is the same as with the RNA-seq data as we are dealing with mRNA reads. The only difference is that when running trimmomatic I used the `-SE` flag since the reads are single-end instead of paired-end reads. The command for bowtie2 also changes because we are using single-end libraries:
