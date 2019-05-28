@@ -65,3 +65,7 @@ do
 htseq-count $i annotation.gtf -f bam -t CDS > $i.count
 done
 ```
+
+- What is the distribution of the counts per gene? Are most genes expressed? How
+many counts would indicate that a gene is expressed?
+> Drawing conclusions out of the raw counts is completely wrong. The distriution will look like a Poisson curve where most genes are low expressed and only a few are significantly expressed. The number of counts that would indicate expression is not trivial and would depend on the data and its distribution.
