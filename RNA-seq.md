@@ -21,3 +21,15 @@ Quality score after trimming             |  Adaptor content after trimming
 
 
 As depicted in the figures, the overall quality didn't improve probably because the reads were already trimmed, but the adaptor content decreased after trimming. I will use the reads that were already trimmed due to disk space quota. 
+
+## Reads mapping
+
+In order to count the transcripts for every gene, we need to get an alignment file first. To get that, I aligned the Illumina paired-end 100bp reads from the RNA-seq experiment to the assembled genome using `bowtie2`. As an experienced bioinformatician I ran `samtools` on the same command to transform the `.sam` file to `.bam` format and save some space. 
+
+```bash
+bowtie2 -x index_file -1 pair_1.fastq.gz -2 pair_2.fastq.gz -S alignment.sam
+samtools view -Sb alignment.sam > alignment.bam
+samtools sort alignment.bam
+samtools index alignment.bam
+rm alignment.sam
+```
