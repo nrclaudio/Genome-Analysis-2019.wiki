@@ -229,25 +229,6 @@ col=colorRampPalette(rev(brewer.pal(9, "RdBu")))(255))
 # nCounts <- counts(dds, normalized=TRUE)
 # heatmap(as.matrix(nCounts[ row.names(topResults), ]), Rowv = NA, col = hmcol, mar = c(8,2))
 ```
-
-### Heatmap of the count matrix
-
-``` r
-select <- order(rowMeans(counts(dds,normalized=TRUE)),
-                decreasing=TRUE)[1:20]
-pheatmap(assay(rld)[select,], cluster_rows=FALSE, show_rownames=FALSE,
-         cluster_cols=FALSE)
-```
-
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-9-1.png)<!-- -->
-
-``` r
-pheatmap(assay(ntd)[select,], cluster_rows=FALSE, show_rownames=FALSE,
-         cluster_cols=FALSE)
-```
-
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-9-2.png)<!-- -->
-
 ### Sample-to-sample euclidian distance plot
 
 ``` r
