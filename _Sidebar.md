@@ -7,3 +7,13 @@
     * [Evaluation](https://github.com/Slakky/stunning-garbanzo/wiki/Genome-assembly:-Evaluation)
     * [Nanopore reads](https://github.com/Slakky/stunning-garbanzo/wiki/Genome-assembly:-Nanopore-reads)
     * [Manual assembly](https://github.com/Slakky/stunning-garbanzo/wiki/Genome-assembly:-Manual-assembly)
+  * [RNA seq](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq)
+    * [Reads processing](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Reads-processing)
+    * [Reads mapping](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Reads-mapping)
+    * [Reads count](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Reads-count)
+  * [Tn seq](https://github.com/Slakky/stunning-garbanzo/wiki/Tn-seq)
+
+
+
+
+
