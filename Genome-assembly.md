@@ -274,6 +274,15 @@ The identification of the plasmids was successful after the assembly (which was 
 
 There are two major missalignments (top left and right corners) between my assembly and the paper's. The first one is expected since we are assembling a circular genome and the assembler might have taken the origin from a different position than in the author's assembly. The other event is more worrying but it's something we already knew from the previous reports, my plasmids are not properly assembled according to the reference assembly (top right corner). 
 
+# Synteny analysis
+
+Although Synteny is usually carried out in different species to look at conservation of homologous genes and gene order, I did a synteny analysis using `ACT` to do the analysis between my assembly and the paper's assembly. I expected to see something similar to what I've already confirmed with the previous dotplot. 
+
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/act_chromosome-chromosome-annotated.png)
+
+As seen on the comparison there is one major inversion on the main chromosome. This is due to -as stated above- the different interpretation of origin between the assemblers because of the circularity of the genome. 
+
+
 # Genome assembly with Nanopore and Illumina reads
 
 In order to try to improve my assembly I used Nanopore long reads in conjunction with short paired-end Illumina reads to build another assembly. This time the tool of choice was `SPAdes`. Which is an hybrid assembler that can take long and short reads as input, giving as a result an improved long-read assembly. 
