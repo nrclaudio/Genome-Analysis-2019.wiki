@@ -200,4 +200,4 @@ heatmap.2(sampleDistMatrix, trace="none", col=colours)
 sum(keptresOrdered$padj < 0.01, na.rm=TRUE)
 ```
 
-   ## 20
+>## 20
