@@ -43,10 +43,26 @@ samtools sort alignment.bam
 samtools index alignment.bam
 rm alignment.sam
 ```
-
+-What percentage of your reads map back to your contigs? Why do you think that
+is?
+> 94.23% overall alignment rate to the contigs. It is a pretty high alignment rate, due to the simplicity of the genome and the size of it. 
 - What potential issues can cause mRNA reads not to map properly to gene in the
 chromosome? Do you expect this to differ between prokaryotic and eukaryotic
 projects?
 >Mapping problems between mRNA reads and the genome can either underestimate or overestimate the read counts of a given gene, hence affecting the differential expression analysis afterwards. This problem is more accused in eukaryotes than in prokaryotes because of the differences in RNA processing and intron and exon contents. 
 - Do you see big differences between replicates?
 >There are currently no major differences in the mapping of the three biological replicates. This doesn't give us major information since the problems might come once we've done the differential expression analysis. 
+
+## Reads count
+
+Once we have an alignment file for every condition and biological replicate (remember we had 3 biological replicates per condition), we can count the reads for every transcript. This will allow us to infer the level of expression in both conditions. 
+
+To do so, I ran `HTseq-count`. It takes as input an annotation file and a bam file:
+
+```bash
+for i in *_sorted.bam
+do
+echo $i
+htseq-count $i annotation.gtf -f bam -t CDS > $i.count
+done
+```
