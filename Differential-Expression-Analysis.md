@@ -1,7 +1,5 @@
 # Differential expression analysis
 
-RNA-seq differential expression
-================
 
 ### Loading needed libraries
 
@@ -173,7 +171,7 @@ EnhancedVolcano(res,
 
     ## Warning: One or more P values is 0. Converting to minimum possible value...
 
-![](BHvsSerum_files/figure-gfm/unnamed-chunk-7-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-7-1.png)<!-- -->
 
 ### Plot log fold change vs mean expression for all genes, red = p \< 0.05
 
@@ -181,7 +179,7 @@ EnhancedVolcano(res,
 plotMA(dds, main='DESeq2: BH vs Serum', ylim=c(-10,10), alpha = 0.01)
 ```
 
-![](BHvsSerum_files/figure-gfm/plotMA-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotMA-1.png)<!-- -->
 
 ### PCA
 
@@ -190,7 +188,7 @@ rld <- rlogTransformation(dds)
 plotPCA(rld, intgroup="condition")
 ```
 
-![](BHvsSerum_files/figure-gfm/plotPCA-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotPCA-1.png)<!-- -->
 
 ### Effects of transformations on the variance
 
@@ -199,13 +197,13 @@ ntd <- normTransform(dds)
 meanSdPlot(assay(ntd))
 ```
 
-![](BHvsSerum_files/figure-gfm/unnamed-chunk-8-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-8-1.png)<!-- -->
 
 ``` r
 meanSdPlot(assay(rld))
 ```
 
-![](BHvsSerum_files/figure-gfm/unnamed-chunk-8-2.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-8-2.png)<!-- -->
 
 ### Plot count for the best gene (lowest pval)
 
@@ -213,7 +211,7 @@ meanSdPlot(assay(rld))
 plotCounts(dds, gene=which.min(resOrdered$padj), intgroup='condition', pch = 19 )
 ```
 
-![](BHvsSerum_files/figure-gfm/plotCounts-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotCounts-1.png)<!-- -->
 
 ### Top genes normalized counts heatmap
 
@@ -224,7 +222,7 @@ trace = "none", dendrogram="both", margins=c(5, 10),
 col=colorRampPalette(rev(brewer.pal(9, "RdBu")))(255))
 ```
 
-![](BHvsSerum_files/figure-gfm/heatmap-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/heatmap-1.png)<!-- -->
 
 ``` r
 # hmcol <- brewer.pal(11,'RdBu')
@@ -241,14 +239,14 @@ pheatmap(assay(rld)[select,], cluster_rows=FALSE, show_rownames=FALSE,
          cluster_cols=FALSE)
 ```
 
-![](BHvsSerum_files/figure-gfm/unnamed-chunk-9-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-9-1.png)<!-- -->
 
 ``` r
 pheatmap(assay(ntd)[select,], cluster_rows=FALSE, show_rownames=FALSE,
          cluster_cols=FALSE)
 ```
 
-![](BHvsSerum_files/figure-gfm/unnamed-chunk-9-2.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-9-2.png)<!-- -->
 
 ### Sample-to-sample euclidian distance plot
 
@@ -259,7 +257,7 @@ colours <- colorRampPalette(rev(brewer.pal(9, "Blues")))(255)
 heatmap.2(sampleDistMatrix, trace="none", col=colours)
 ```
 
-![](BHvsSerum_files/figure-gfm/pheatmap-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/pheatmap-1.png)<!-- -->
 
 ### ¿How many genes have a padj value smaller than 0.001?
 
