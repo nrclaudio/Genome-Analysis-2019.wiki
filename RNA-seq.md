@@ -62,7 +62,6 @@ To do so, I ran `HTseq-count`. It takes as input an annotation file and a bam fi
 ```bash
 for i in *_sorted.bam
 do
-echo $i
 htseq-count $i annotation.gtf -f bam -t CDS > $i.count
 done
 ```
