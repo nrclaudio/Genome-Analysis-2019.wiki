@@ -108,7 +108,7 @@ kepttopResults
 plotMA(keptresOrdered, main='DESeq2: BH vs HSerum', ylim=c(-10,10), alpha = 0.05)
 ```
 
-![](HSvsBH_files/figure-gfm/plotMA-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotMA-1-1.png)<!-- -->
 
 ### PCA
 
@@ -124,7 +124,7 @@ keptrld <- rlogTransformation(keptdds, blind=TRUE)
 plotPCA(keptrld)
 ```
 
-![](HSvsBH_files/figure-gfm/plotPCA-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotPCA-1-1.png)<!-- -->
 
 ### Effects of transformations on the variance
 
@@ -133,13 +133,13 @@ keptntd <- normTransform(keptdds)
 meanSdPlot(assay(keptntd))
 ```
 
-![](HSvsBH_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-6-1-1.png)<!-- -->
 
 ``` r
 meanSdPlot(assay(keptrld))
 ```
 
-![](HSvsBH_files/figure-gfm/unnamed-chunk-6-2.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-6-2-1.png)<!-- -->
 
 ### Plot count for the best gene (lowest pval)
 
@@ -147,7 +147,7 @@ meanSdPlot(assay(keptrld))
 plotCounts(keptdds, gene=which.min(keptresOrdered$padj), intgroup='condition', pch = 19 )
 ```
 
-![](HSvsBH_files/figure-gfm/plotCounts-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotCounts-1-1.png)<!-- -->
 
 ### Top genes normalized counts heatmap
 
@@ -158,7 +158,7 @@ trace = "none", dendrogram="both", margins=c(5, 10), labRow = rownames(kepttopVa
 col=colorRampPalette(rev(brewer.pal(9, "RdBu")))(255))
 ```
 
-![](HSvsBH_files/figure-gfm/heatmap-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/heatmap-1-1.png)<!-- -->
 
 ``` r
 # hmcol <- brewer.pal(11,'RdBu')
@@ -166,23 +166,6 @@ col=colorRampPalette(rev(brewer.pal(9, "RdBu")))(255))
 # heatmap(as.matrix(nCounts[ row.names(topResults), ]), Rowv = NA, col = hmcol, mar = c(8,2))
 ```
 
-### Heatmap of the count matrix
-
-``` r
-select <- order(rowMeans(counts(keptdds,normalized=TRUE)),
-                decreasing=TRUE)[1:20]
-pheatmap(assay(keptrld)[select,], cluster_rows=FALSE, show_rownames=FALSE,
-         cluster_cols=FALSE)
-```
-
-![](HSvsBH_files/figure-gfm/unnamed-chunk-7-1.png)<!-- -->
-
-``` r
-pheatmap(assay(keptntd)[select,], cluster_rows=FALSE, show_rownames=FALSE,
-         cluster_cols=FALSE)
-```
-
-![](HSvsBH_files/figure-gfm/unnamed-chunk-7-2.png)<!-- -->
 
 ### Sample-to-sample euclidian distance plot
 
@@ -193,7 +176,7 @@ colours <- colorRampPalette(rev(brewer.pal(9, "Blues")))(255)
 heatmap.2(sampleDistMatrix, trace="none", col=colours)
 ```
 
-![](HSvsBH_files/figure-gfm/pheatmap-1.png)<!-- -->
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/pheatmap-1-1.png)<!-- -->
 
 ### ¿How many genes have a padj value smaller than 0.01?
 ``` r
