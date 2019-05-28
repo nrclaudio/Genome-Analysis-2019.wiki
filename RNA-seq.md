@@ -2,6 +2,7 @@
 
 ## Experimental design
 
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/ED_RNAseq.png)
 
 ## Reads quality check and trimming
 
