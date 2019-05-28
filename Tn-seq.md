@@ -14,3 +14,5 @@ for file in `ls single_end.fastq.gz | sed 's/.fastq.gz//'`; do
 done
 ```
 
+After this we can run HTseq-count to get the counts per gene the same way as with the RNA-seq data.
+
