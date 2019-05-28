@@ -65,6 +65,7 @@ do
 htseq-count $i annotation.gtf -f bam -t CDS > $i.count
 done
 ```
+Out of this command I got a tab separated table with the counts for every gene. One table per condition and sample.
 
 - What is the distribution of the counts per gene? Are most genes expressed? How
 many counts would indicate that a gene is expressed?
