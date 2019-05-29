@@ -57,14 +57,14 @@ resOrdered <- res[order(res$log2FoldChange),]
 nrow(resOrdered)
 ```
 
-    ## [1] 2876
+    ## How many genes after the first filtering step? [1] 2876
 
 ``` r
 sig <- resOrdered [ which(abs(resOrdered$log2FoldChange) > 2 | abs(resOrdered$log2FoldChange) < 0.5),]
 nrow(sig)
 ```
 
-    ## [1] 1423
+    ## [1] How many genes after the second filtering step? 1423
 
 ``` r
 sig <- sig[ order(sig$log2FoldChange), ]
@@ -115,10 +115,10 @@ head(sig, n=20)
     ## ddc             0.000000e+00  0.000000e+00      1
     ## yfmO_2          4.390400e-09  7.449435e-09      1
 
-### Top 50 results
+### Top 10 results downregulated
 
 ``` r
-n = 50
+n = 10
 topResults <- rbind( resOrdered[ abs(resOrdered[,'log2FoldChange']) > 2, ][1:n,], 
                      resOrdered[ abs(resOrdered[,'log2FoldChange']) < 0.5, ][n:1,] )
 topResults[c(1:5,(2*n-4):(2*n)), c('baseMean','log2FoldChange','padj')]
@@ -188,22 +188,9 @@ plotPCA(rld, intgroup="condition")
 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/plotPCA-1.png)<!-- -->
 
-### Effects of transformations on the variance
 
-``` r
-ntd <- normTransform(dds)
-meanSdPlot(assay(ntd))
-```
 
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-8-1.png)<!-- -->
-
-``` r
-meanSdPlot(assay(rld))
-```
-
-![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-8-2.png)<!-- -->
-
-### Plot count for the best gene (lowest pval)
+### Plot count for the best gene (lowest padj)
 
 ``` r
 plotCounts(dds, gene=which.min(resOrdered$padj), intgroup='condition', pch = 19 )
