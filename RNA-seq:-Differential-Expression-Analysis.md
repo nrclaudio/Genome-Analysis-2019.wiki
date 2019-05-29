@@ -219,3 +219,14 @@ sum(filtered_res$padj < 0.001, na.rm=TRUE)
 ```
 
     ## [1] 802
+
+- What effect and implications has the p-value selection in the expression results?
+> In technical terms, a P value is the probability of obtaining an effect (difference in expression between both conditions) at least as extreme as the one in your sample data, assuming the truth of the null hypothesis (no difference in expression between the conditions). Every gene has a p-value and an adjusted p-value associated with its log2FoldChange, choosing a lower p-value will exclude more genes whereas a higher p-value will be less strict with our data and will include more genes. But one should not just increase the pvalue threshold freely since it will increase the chances of doing Type I errors: rejecting the null hypothesis when it is actually true
+- What is the q-value and how does it differ from the p-value? Which one should you
+use to determine if the result is statistically significant?
+> The q-values is de adjusted p-value. We need to adjust the p-value for multiple testing, if we have a 5% chance of Type I error in every gene, if we test thousands of genes, the False Discovery Rate increases fast. There are different ways of correcting the p-value, the Bonferroni correction and the False Discovery Rates correction being the most used ones. To test for significance we should look at the adjusted p-value.
+- Do you need any normalization step? What would you normalize against? Does
+DESeq do it?
+>Yes, I'd normalize by the sequencing depth and RNA composition. Yes, in several steps. 1. Creates a pseudo-reference sample 2. Calculates ratio of each sample to the reference. 3. Calculate the normalization factor for each sample 4. Calculate the normalized count values using the normalization factor
+- What would you do to increase the statistical power of your expression analysis?
+>As statistical power is inversely correlated with the type II error rate ( 1 - beta), we can increase statistical power by increasing alpha. If we could redo the experiment the mos straightforward way to increase statistical power would be to increase the sample size.
