@@ -115,30 +115,20 @@ head(sig, n=20)
     ## ddc             0.000000e+00  0.000000e+00      1
     ## yfmO_2          4.390400e-09  7.449435e-09      1
 
-### Top 10 results downregulated
+### Effects of transformations on the variance
 
 ``` r
-n = 10
-topResults <- rbind( resOrdered[ abs(resOrdered[,'log2FoldChange']) > 2, ][1:n,], 
-                     resOrdered[ abs(resOrdered[,'log2FoldChange']) < 0.5, ][n:1,] )
-topResults[c(1:5,(2*n-4):(2*n)), c('baseMean','log2FoldChange','padj')]
+ntd <- normTransform(dds)
+meanSdPlot(assay(ntd))
 ```
 
-    ## log2 fold change (MLE): condition Serum vs BH 
-    ##  
-    ## DataFrame with 10 rows and 3 columns
-    ##                        baseMean     log2FoldChange                 padj
-    ##                       <numeric>          <numeric>            <numeric>
-    ## lacS           1638.96204922891  -6.08094684074269                    0
-    ## lacC_2         17765.2868754275  -6.07715136483351                    0
-    ## acpA_1         27510.0495552995  -5.73518810450816                    0
-    ## FECAFAII_00647 5.04286606118532  -5.70008504491402 0.000171967674466086
-    ## fabD           33794.8286912533  -5.68795779564647                    0
-    ## FECAFAII_01305 1461.48840111202 -0.493895221475464 1.91154244907492e-09
-    ## gatA_3         252.748714294768 -0.494341898421819 0.000287961055009789
-    ## FECAFAII_02823 104.068094443419 -0.494484445231963   0.0330573939142789
-    ## ebgA           202.533713528896 -0.495078558451828   0.0025183309269841
-    ## nagA           12188.5352057524 -0.498635453417903 1.60965021893617e-20
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-8-1.png)<!-- -->
+
+``` r
+meanSdPlot(assay(rld))
+```
+
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-8-2.png)<!-- -->
 
 ### Volcano plot
 
