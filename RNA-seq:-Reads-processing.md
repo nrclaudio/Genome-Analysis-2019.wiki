@@ -1,1 +1,31 @@
 # Reads processing
+
+Before mapping the paired-end Illumina reads to the genome we have to check their quality. To do so, againg, I used FastQC:
+
+Quality score before trimming             |  Adaptor content before trimming
+:-------------------------:|:-------------------------:
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_01.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_02.png)
+
+It looks like the reads have been already trimmed, but there's some residual universal adaptor content. I'm going to run `Trimmomatic` to get rid of these:
+
+```bash
+trimmomatic PE -phred33 pair_1.fastq.gz pair_2.fastq.gz pairedout_pair_1.fq.gz unpairedout_pair_1.fq.gz pairedout_pair_2.fq.gz unpairedout_pair_2.fq.gz ILLUMINACLIP:/sw/apps/bioinfo/trimmomatic/0.36/rackham/adapters/TruSeq3-PE-2.fa:2:25:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
+```
+- How many reads have been discarded after trimming?
+> Before the trimming the files contained on average 13800000 reads, after the trimming step the files contained on average 13600000 reads
+- How can this affect your future analyses and results?
+> Decreasing the amount of reads available is going to decrease the coverage, which in turn reduces the amount of data available. But the reads are higher in quality, meaning that we can better trust our results.
+- How is the quality of your data after trimming?
+> The quality is exactly the same because the reads were already processed before.
+- What do the LEADING, TRAILING and SLIDINGWINDOW options do?
+>LEADING removes low quality scores (default or user set) from the leading end of the reads. TRAILING does the same but in the trailing end. SLIDINGWINDOW is an average quality score (default or user set) for which trimmomatic will start trimming the read or not, depending if the condition is met.
+
+
+Then, I ran again FastQC to see if something changed in the reads I got from Trimmomatic:
+
+Quality score after trimming             |  Adaptor content after trimming
+:-------------------------:|:-------------------------:
+![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_03.png)  |  ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/FastQC_RNA_04.png)
+
+
+As depicted in the figures, the overall quality didn't improve probably because the reads were already trimmed, but the adaptor content decreased after trimming. I will use the reads that were already trimmed due to disk space quota. 
