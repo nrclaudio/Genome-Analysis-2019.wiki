@@ -13,7 +13,7 @@ library("pheatmap")
 library("vsn")
 library("gplots")
 library("genefilter")
-library(EnhancedVolcano)
+library("EnhancedVolcano")
 ```
 
 ### Tidying up the data
@@ -168,8 +168,6 @@ EnhancedVolcano(res,
     gridlines.major = FALSE,
     gridlines.minor = FALSE)
 ```
-
-    ## Warning: One or more P values is 0. Converting to minimum possible value...
 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/unnamed-chunk-7-1.png)<!-- -->
 
