@@ -209,11 +209,6 @@ col=colorRampPalette(rev(brewer.pal(9, "RdBu")))(255))
 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/heatmap-1.png)<!-- -->
 
-``` r
-# hmcol <- brewer.pal(11,'RdBu')
-# nCounts <- counts(dds, normalized=TRUE)
-# heatmap(as.matrix(nCounts[ row.names(topResults), ]), Rowv = NA, col = hmcol, mar = c(8,2))
-```
 ### Sample-to-sample euclidian distance plot
 
 ``` r
