@@ -17,8 +17,7 @@
 
   * [Tn seq](https://github.com/Slakky/stunning-garbanzo/wiki/Tn-seq)
     * [Differential expression](https://github.com/Slakky/stunning-garbanzo/wiki/Tn-seq:-Differential-Expression-Analysis)
-
-
+  * [Conclusions](https://github.com/Slakky/stunning-garbanzo/wiki/Conclusions)
 
 
 
