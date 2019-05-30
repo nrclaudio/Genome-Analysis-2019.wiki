@@ -10,7 +10,7 @@ The Gram-positive bacterium *Enterococcus faecium* is a commensal of the human g
 
 This is a exploratory experiment since they are trying to look for drug / treatment targets that could lead to a reduced fitness of the bacteria. 
 
-How come can *E. faecium* grow on human serum (low nutrients)? They try to find out by identifying essential genes in this process by Tn-seq (high throughput sequencing technique for screening). In addition, they determined the transcriptomal response in that environment followed by an analysis of two of the found genes that contribute to growth in serum. 
+How come can *E. faecium* grow on human serum being this media so low in nutrients? They try to find out by identifying essential genes in this process by Tn-seq (high throughput sequencing technique for screening). In addition, they determined the transcriptomal response in that environment.
 
 ---
 
