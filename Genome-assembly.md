@@ -276,7 +276,7 @@ There are two major missalignments (top left and right corners) between my assem
 
 # Synteny analysis
 
-Although Synteny is usually carried out in different species to look at conservation of homologous genes and gene order, I did a synteny analysis using `ACT` to do the analysis between my assembly and the paper's assembly. I expected to see something similar to what I've already confirmed with the previous dotplot. 
+Although Synteny is usually carried out in different species to look at conservation of homologous genes and gene order, I did a synteny analysis using `ACT` to do a quality check between my assembly and the paper's assembly. I expected to see something similar to what I've already confirmed with the previous dotplot. 
 
 ![](https://github.com/Slakky/stunning-garbanzo/blob/master/images_github/act_chromosome-chromosome-annotated.png)
 
