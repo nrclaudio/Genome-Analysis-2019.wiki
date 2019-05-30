@@ -92,7 +92,7 @@ Tn-seq samples were sequenced (50 nt, single-end) on one lane of a Illumina Hise
 
 ## Metadata
 
-_Genome assembly_
+_Genome assembly stats and AN_
 
 
 | Plasmid name | Size (bp) | Sequence coverage | Accession number |
@@ -105,7 +105,7 @@ _Genome assembly_
 |    pE745-5   |   55167   |       166,16      |     CP014534     |
 |    pE745-6   |   65558   |       176,04      |     CP014535     |
 
-_RNA-seq_
+_RNA-seq differentially expressed genes_
 
 
 | Synonym       | Chromosome/Plasmid | Name   | Product                                             | Fold HSerum/BHI RNA-Seqa | q HSerum/BHI RNA-Seqb | 
@@ -125,7 +125,7 @@ _RNA-seq_
 
 >it cotinues...
 
-_Tn-seq_
+_Tn-seq essential genes for growth in human serum_
 
 
 | Synonym       | Chromosome/Plasmid | Name   | Product                                                       | fold change BHI/HSerum Tn-seqa | q BHI/HSerum_Tn-seqb | 
