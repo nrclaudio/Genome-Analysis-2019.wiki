@@ -36,6 +36,6 @@ purA and purH are genes responsible in the biosynthesis of purines. Purines are 
 
 Finally, clsA_2 and lyt_A are genes responsible for the cell membrane physical properties, which may contribute to an increased fitness of the bacteria in this media.
 
-# Conclusion
+# Final thoughts
 
 Finding essential genes is an important step in finding new drug targets to reduce fitness of a given organism. In this case I have proven through a bioinformatic analysis that the genes previously mentioned may constitute a good starting point for future experimental research in _Enterococcus faecium_. 
