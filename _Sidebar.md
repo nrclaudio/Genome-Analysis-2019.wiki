@@ -11,8 +11,9 @@
     * [Reads processing](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Reads-processing)
     * [Reads mapping](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Reads-mapping)
     * [Reads count](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Reads-count)
-    * [Differential expression](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Differential-Expression-Analysis)
     * [Antibiotic resistance genes finding](https://github.com/Slakky/stunning-garbanzo/wiki/Genome-assembly:-Antibiotic-resistance-genes-finding)
+    * [Differential expression](https://github.com/Slakky/stunning-garbanzo/wiki/RNA-seq:-Differential-Expression-Analysis)
+    
 
   * [Tn seq](https://github.com/Slakky/stunning-garbanzo/wiki/Tn-seq)
     * [Differential expression](https://github.com/Slakky/stunning-garbanzo/wiki/Tn-seq:-Differential-Expression-Analysis)
