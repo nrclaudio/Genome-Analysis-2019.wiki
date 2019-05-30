@@ -38,4 +38,4 @@ Finally, clsA_2 and lyt_A are genes responsible for the cell membrane physical p
 
 # Conclusion
 
-Finding essential genes is an important step in finding new drug targets to reduce fitness of a given organism. In this case I have proven through a bioinformatic analysis that the genes previously mentioned may constitute a good starting point for future experimental research on _Enterococcus faecium_. 
+Finding essential genes is an important step in finding new drug targets to reduce fitness of a given organism. In this case I have proven through a bioinformatic analysis that the genes previously mentioned may constitute a good starting point for future experimental research in _Enterococcus faecium_. 
