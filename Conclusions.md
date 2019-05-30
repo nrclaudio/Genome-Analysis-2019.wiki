@@ -30,5 +30,12 @@ As seen on the corresponding section, only 20 genes were differentially expresse
 
 There are three major biological relevant processes in this list: carbohydrate metabolism, DNA biosynthesis and cell membrane physics.
 
-When it comes to the carbohydrate metabolism
+When it comes to the carbohydrate metabolism manZ_5 encode for a protein that may be part of the glucose uptake system, explaining why this bacteria can grow in such a nutrient poor media. Even if there's little sugar content in blood, the essentiality of this gene for its growth is telling us that it plays an important role on its survival. 
 
+purA and purH are genes responsible in the biosynthesis of purines. Purines are not only involved in DNA biosynthesis but also in ATP anabolism, it's reasonable to think that these genes are essential to grow in such harsh conditions. These genes together with pyrF and pyrC also contribute, as said previously, to DNA biosynthesis, seem to hint towards an increased transcription or growth rate in this medium. 
+
+Finally, clsA_2 and lyt_A are genes responsible for the cell membrane physical properties, which may contribute to an increased fitness of the bacteria in this media.
+
+# Conclusion
+
+Finding essential genes is an important step in finding new drug targets to reduce fitness of a given organism. In this case I have proven through a bioinformatic analysis that the genes previously mentioned may constitute a good starting point for future experimental research on _Enterococcus faecium_. 
